@@ -1,0 +1,17 @@
+{
+  "id": "yuanshen-splash",
+  "name": "原神启动",
+  "version": "1.0.0",
+  "description": "显示原神的开屏动画",
+  "author": {
+    "name": "I账户已注销I",
+    "url": "https://github.com/zhuxiaojt"
+  },
+  "repository": "https://github.com/zhuxiaojt/SLPlugin-yuanshen-splash",
+  "icon": "icon.png",
+  "main": "main.lua",
+  "permissions": [
+    "ui",
+    "log"
+  ]
+}
